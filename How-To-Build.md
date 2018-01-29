@@ -6,7 +6,7 @@ Supported compilers are Clang, GCC, MVSC with C++11 support and above.
 2. [Conan](https://conan.io)
    - [Poco](https://pocoproject.org)
 
-In order to build the project use the appropriate `build-` or `cmakegen-` script from the [scripts](https://github.com/SMelanko/PocoHttpWebServer/tree/master/scripts) directory depending on your compiler and architecture.
+In order to build the project use the appropriate `build-` or `cmakegen-` script from the [scripts](https://github.com/SMelanko/PocoHttpWebServer/tree/master/scripts) directory depending on your compiler and architecture, for example
 
 Linux:
 ```
