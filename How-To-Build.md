@@ -1,7 +1,3 @@
-Welcome to the PocoHttpWebServer wiki!
-
-## How To Build
-
 Supported compilers are Clang, GCC, MVSC with C++11 support and above.
 
 ### Dependencies
