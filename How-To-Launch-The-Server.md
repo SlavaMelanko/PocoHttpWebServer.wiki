@@ -5,6 +5,8 @@ There are a couple of ways to launch the server:
 [Build the project](https://github.com/SMelanko/PocoHttpWebServer/wiki/How-To-Build-The-Project) and then go to the `build` folder where there is a `bin` directory.
 Start executable file as usual.
 
+To verify the results open http://localhost:4000/ link.
+
 2. ## As [Docker](https://www.docker.com) Container (Linux)
 
 In order to build an image please use [Dockerfile](https://github.com/SMelanko/PocoHttpWebServer/blob/master/docker/Dockerfile), e.g.
@@ -28,12 +30,19 @@ So now you can start the container
 $ sudo docker run -d -p 4000:9980 0f17df913f7c
 ```
 
-As a result, the server has been launched and last but not least check the result
+As a result, the server has been launched.
 
-// TODO: Image here
+Last but not least check the result using the same link as above
 
-Fortunately there is [Docker Hub](https://hub.docker.com/r/smela/gcc-dev/) where current image has been uploaded and now you can simply pull it
+![](https://github.com/SMelanko/PocoHttpWebServer/blob/master/docs/imgs/launch-in-docker-container-v1.png)
+
+Fortunately there is no need to build the image every time. There is [Docker Hub](https://hub.docker.com/r/smela/gcc-dev/) where current image has been uploaded and now you can simply pull it
 
 ``` sh
 $ docker pull smela/gcc-dev:v1
 ```
+
+Useful links:
+
+- [Get started with Docker](https://docs.docker.com/get-started/)
+- [Docker Deep Dive](https://www.pluralsight.com/courses/docker-deep-dive)
