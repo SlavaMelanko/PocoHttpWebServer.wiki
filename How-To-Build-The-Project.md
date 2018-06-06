@@ -9,21 +9,21 @@ Supported compilers are Clang, GCC, MVSC with C++11 support and above.
 In order to build the project use the appropriate `build-` or `cmakegen-` script from the [scripts](https://github.com/SMelanko/PocoHttpWebServer/tree/master/scripts) directory depending on your compiler and architecture, for example
 
 Linux:
-```
-# cd $PROJECT_DIR/scripts
-# chmod +x build-gcc-x64-release
-# ./build-gcc-x64-release
+``` bash
+cd $PROJECT_DIR/scripts
+chmod +x build-gcc-x64-release
+./build-gcc-x64-release
 ```
 
 macOS:
-```
-# cd $PROJECT_DIR/scripts
-# chmod +x build-clang-x64-release
-# ./build-clang-x64-release
+``` bash
+cd $PROJECT_DIR/scripts
+chmod +x build-clang-x64-release
+./build-clang-x64-release
 ```
 
 Windows:
-```
-# cd %PROJECT_DIR%/scripts
-# ./build-msvc14-x64-release.cmd
+``` bash
+cd %PROJECT_DIR%/scripts
+./build-msvc14-x64-release.cmd
 ```
