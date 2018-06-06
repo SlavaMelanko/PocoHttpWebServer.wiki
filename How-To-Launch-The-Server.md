@@ -24,7 +24,7 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 gcc-dev             latest              0f17df913f7c        11 minutes ago      1.92GB
 ```
 
-So now you can start the container
+Now you can start the container
 
 ``` sh
 $ sudo docker run -d -p 4000:9980 0f17df913f7c
@@ -34,13 +34,15 @@ As a result, the server has been launched.
 
 Last but not least check the result using the same link as above
 
-![](https://github.com/SMelanko/PocoHttpWebServer/blob/master/docs/imgs/launch-in-docker-container-v1.png)
+![](https://github.com/SMelanko/PocoHttpWebServer/blob/master/doc/imgs/launch-in-docker-container-v1.png)
 
 Fortunately there is no need to build the image every time. There is [Docker Hub](https://hub.docker.com/r/smela/gcc-dev/) where current image has been uploaded and now you can simply pull it
 
 ``` sh
-$ docker pull smela/gcc-dev:v1
+$ docker pull smela/gcc-dev:latest
 ```
+
+The latest version is built automatically by [cloud.docker.com](https://cloud.docker.com/swarm/smela/repository/docker/smela/gcc-dev/general)
 
 Useful links:
 
