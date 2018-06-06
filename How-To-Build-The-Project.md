@@ -11,15 +11,15 @@ In order to build the project use the appropriate `build-` or `cmakegen-` script
 Linux:
 ```
 # cd $PROJECT_DIR/scripts
-# chmod +x build-gcc-x64-release.sh
-# ./build-gcc-x64-release.sh
+# chmod +x build-gcc-x64-release
+# ./build-gcc-x64-release
 ```
 
 macOS:
 ```
 # cd $PROJECT_DIR/scripts
-# chmod +x build-clang-x64-release.sh
-# ./build-clang-x64-release.sh
+# chmod +x build-clang-x64-release
+# ./build-clang-x64-release
 ```
 
 Windows:
