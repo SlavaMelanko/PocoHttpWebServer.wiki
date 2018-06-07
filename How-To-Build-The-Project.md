@@ -27,3 +27,5 @@ Windows:
 cd %PROJECT_DIR%/scripts
 ./build-msvc14-x64-release.cmd
 ```
+
+In case these instructions don't work for you, please look at the travis build script might help.
