@@ -4,8 +4,14 @@ A system monitor is a software component used to monitor resources and performan
 
 Running Prometheus on Docker
 
-```
-docker run -p 9090:9090 prom/prometheus
+``` bash
+docker run -p 9090:9090 -v ~/Development/Projects/PocoHttpWebServer/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml prom/prometheus
 ```
 
 Open `http://localhost:9090/` in a browser
+
+# Prometheus Node Exporter
+
+``` bash
+docker run -p 9100:9100 prom/node-exporter
+```
