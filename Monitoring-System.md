@@ -15,3 +15,9 @@ Open `http://localhost:9090/` in a browser
 ``` bash
 docker run -p 9100:9100 prom/node-exporter
 ```
+
+# [Grafana](http://docs.grafana.org/installation/docker/)
+
+``` bash
+docker run -i -p 3000:3000 grafana/grafana
+```
