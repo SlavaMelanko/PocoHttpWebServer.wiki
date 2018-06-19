@@ -22,4 +22,7 @@ docker run -p 9100:9100 prom/node-exporter
 docker run -i -p 3000:3000 grafana/grafana
 ```
 
-admin / admin
+Credentials: admin / admin
+
+1. Add `Data Source`
+2. Import Dashboard, e.g. 6126
