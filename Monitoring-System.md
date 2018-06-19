@@ -21,3 +21,5 @@ docker run -p 9100:9100 prom/node-exporter
 ``` bash
 docker run -i -p 3000:3000 grafana/grafana
 ```
+
+admin / admin
