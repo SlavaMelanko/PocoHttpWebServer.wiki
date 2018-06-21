@@ -4,6 +4,8 @@ A system monitor is a software component used to monitor resources and performan
 * [Source #2](https://habr.com/company/otus/blog/341862/)
 * [Source #3](https://github.com/feinstruktur/blogpost-prometheus/blob/master/docker-compose.yml)
 
+# Docker
+
 ## [Prometheus](https://prometheus.io/docs/introduction/overview/)
 
 Running Prometheus on Docker
@@ -30,3 +32,10 @@ Credentials: admin / admin
 
 1. Add `Data Source`, select `Prometheus` and enter Node Exporter URL
 2. Import dashboard, e.g. [6126](https://grafana.com/dashboards/6126)
+
+# Docker Compose
+
+``` bash
+cd $PROJECT/prometheus
+docker-compose up
+```
