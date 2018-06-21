@@ -1,6 +1,7 @@
 A system monitor is a software component used to monitor resources and performance in a computer system.
 
-* [Source 1](https://www.digitalocean.com/community/tutorials/how-to-install-prometheus-using-docker-on-centos-7)
+* [Source #1](https://www.digitalocean.com/community/tutorials/how-to-install-prometheus-using-docker-on-centos-7)
+* [Source #2](https://habr.com/company/otus/blog/341862/)
 
 # Prometheus
 
