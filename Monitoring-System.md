@@ -24,7 +24,7 @@ docker run -p 9100:9100 prom/node-exporter
 docker run -i -p 3000:3000 grafana/grafana
 ```
 
-Credentials: admin / admin
+Credentials: admin / qweqwe
 
 1. Add `Data Source`, select `Prometheus` and enter Node Exporter URL
 2. Import dashboard, e.g. [6126](https://grafana.com/dashboards/6126)
