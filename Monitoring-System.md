@@ -31,9 +31,20 @@ Credentials: admin / qweqwe
 
 # Docker Compose
 
+## Run
+
 ``` bash
 cd $PROJECT/prometheus
 docker-compose up
+```
+
+## Stop
+
+``` bash
+^CGracefully stopping... (press Ctrl+C again to force)
+Stopping grafana       ... done
+Stopping node-exporter ... done
+Stopping prometheus    ... done
 ```
 
 # Links
